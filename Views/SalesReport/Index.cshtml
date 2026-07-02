@@ -1,0 +1,76 @@
+@model IEnumerable<Gaming_store.Models.SaleItem>
+
+    @{
+    ViewData["Title"] = "Executive Sales Report";
+    }
+
+    <div class="container my-4">
+        <div class="mb-4">
+            <h1 class="display-6 fw-bold m-0">Store Revenue & Sales Report</h1>
+            <p class="text-muted m-0">Real-time breakdown of game item transactions across the system ledger.</p>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="card border-0 bg-primary text-white shadow-sm p-3">
+                    <div class="small fw-semibold text-uppercase opacity-75">Gross Revenue</div>
+                    <div class="display-6 fw-bold">$@(((decimal)ViewBag.TotalRevenue).ToString("N2"))</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 bg-success text-white shadow-sm p-3">
+                    <div class="small fw-semibold text-uppercase opacity-75">Total Units Sold</div>
+                    <div class="display-6 fw-bold">@ViewBag.TotalItemsSold Units</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 bg-dark text-white shadow-sm p-3">
+                    <div class="small fw-semibold text-uppercase opacity-75">Completed Orders</div>
+                    <div class="display-6 fw-bold">@ViewBag.TotalTransactions Invoices</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-light border-0 py-3">
+                <h5 class="m-0 fw-bold text-secondary">Itemized Transaction Stream</h5>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th class="ps-3">Invoice ID</th>
+                            <th>Timestamp (UTC)</th>
+                            <th>Game Title</th>
+                            <th class="text-center">Qty Bought</th>
+                            <th class="text-end">Unit Price</th>
+                            <th class="text-end pe-3">Line Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+    {
+                        <tr>
+                            <td colspan="6" class="text-center py-4 text-muted">No customer invoices processed in this sequence.</td>
+                        </tr>
+    }
+    else
+    {
+        foreach (var item in Model)
+        {
+            decimal lineTotal = item.Quantity * item.UnitPrice;
+                        <tr>
+                            <td class="ps-3 fw-bold text-primary">#@item.SaleId</td>
+                            <td class="text-muted">@item.Sale.SoldAt.ToString("yyyy-MM-dd HH:mm")</td>
+                            <td class="fw-semibold">@(item.Product != null ? item.Product.title : $"Product ID: {item.ProductId}")</td>
+                            <td class="text-center fw-bold">@item.Quantity</td>
+                            <td class="text-end text-secondary">$@item.UnitPrice.ToString("F2")</td>
+                            <td class="text-end fw-bold text-success pe-3">$@lineTotal.ToString("F2")</td>
+                        </tr>
+        }
+    }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>

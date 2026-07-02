@@ -1,0 +1,1004 @@
+﻿@model IEnumerable<ProductDashboard>
+
+@{
+    ViewData["Title"] = "Products Display";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products Display</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+        <style >
+            *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            }
+
+            :root {
+            --bg: #0d0d0f;
+            --surface: #16161a;
+            --surface2: #1c1c22;
+            --border: #2a2a32;
+            --border2: #333340;
+            --accent: #c8f135;
+            --accent2: #3dffd0;
+            --danger: #ff5f5f;
+            --yellow: #ffd166;
+            --text: #e8e8f0;
+            --muted: #6b6b80;
+            --radius: 10px;
+            }
+
+            /* FIX: Scope everything down so it applies inside the _Layout container instead of hijacking the global body tag */
+            body {
+            background: var(--bg) !important;
+            color: var(--text);
+            font-family: 'DM Mono', monospace;
+            min-height: 100vh;
+            }
+
+            /* FIX: Centers the content element nicely inside the master layout container wrapper */
+            .page-wrap {
+            max-width: 100%;
+            width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            }
+
+            /* ── Header ── */
+            .tag {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(200,241,53,0.08);
+            border: 1px solid rgba(200,241,53,0.25);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 14px;
+            }
+
+            h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(28px, 5vw, 48px);
+            font-weight: 800;
+            line-height: 1.1;
+            color: var(--text);
+            }
+
+            h1 span {
+            color: var(--accent);
+            }
+
+            .subtitle {
+            margin-top: 8px;
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 32px;
+            }
+
+            /* ── Card ── */
+            .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px 28px;
+            margin-bottom: 20px;
+            }
+
+            /* ── Search row ── */
+            .search-row {
+            display: flex;
+            gap: 12px;
+            align-items: flex-end;
+            }
+
+            .field {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            position: relative;
+            }
+
+            label {
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted);
+            }
+
+            input[type="text"] {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            font-family: 'DM Mono', monospace;
+            font-size: 14px;
+            padding: 12px 14px;
+            border-radius: var(--radius);
+            outline: none;
+            width: 100%;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            }
+
+            input[type="text"]:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(200,241,53,0.1);
+            }
+
+            input[type="text"]::placeholder {
+            color: var(--muted);
+            }
+
+            /* ── Dropdown suggestions ── */
+            .suggestions {
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            background: var(--surface2);
+            border: 1px solid var(--border2);
+            border-radius: var(--radius);
+            z-index: 200;
+            max-height: 280px;
+            overflow-y: auto;
+            display: none;
+            }
+
+            .suggestions.open {
+            display: block;
+            }
+
+            .sug-item {
+            padding: 10px 14px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            transition: background 0.12s;
+            }
+
+            .sug-item:last-child {
+            border-bottom: none;
+            }
+
+            .sug-item:hover,
+            .sug-item.kb-active {
+            background: rgba(200,241,53,0.07);
+            }
+
+            .sug-item.out {
+            opacity: 0.4;
+            cursor: not-allowed;
+            pointer-events: none;
+            }
+
+            .sug-left {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            }
+
+            .sug-title {
+            font-size: 13px;
+            color: var(--text);
+            }
+
+            .sug-meta {
+            font-size: 10px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--muted);
+            }
+
+            .sug-price {
+            font-family: 'Syne', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--accent);
+            flex-shrink: 0;
+            margin-left: 12px;
+            }
+
+            .stock-ok {
+            color: var(--accent2);
+            }
+
+            .stock-low {
+            color: var(--yellow);
+            }
+
+            .stock-out {
+            color: var(--danger);
+            }
+
+            .no-results {
+            padding: 14px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--muted);
+            }
+
+            /* ── Add button ── */
+            .btn-add {
+            font-family: 'Syne', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            background: var(--accent);
+            color: #0d0d0f;
+            border: none;
+            border-radius: var(--radius);
+            padding: 0 24px;
+            height: 46px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+            transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+            white-space: nowrap;
+            }
+
+            .btn-add:hover {
+            background: #C8F135;
+            box-shadow: 0 0 24px rgba(200,241,53,0.25);
+            transform: translateY(-1px);
+            }
+
+            .btn-add:disabled {
+            background: var(--border2);
+            color: var(--muted);
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+            }
+
+            /* ── Stock hint ── */
+            .stock-hint {
+            display: none;
+            align-items: center;
+            gap: 7px;
+            margin-top: 10px;
+            font-size: 12px;
+            letter-spacing: 0.06em;
+            }
+
+            .stock-hint.show {
+            display: flex;
+            }
+
+            .hint-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            }
+
+            /* ── Order table card ── */
+            .table-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            }
+
+            .tcard-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 20px;
+            background: var(--surface2);
+            border-bottom: 1px solid var(--border2);
+            }
+
+            .tcard-title {
+            font-family: 'Syne', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            }
+
+            .count-badge {
+            font-size: 11px;
+            background: rgba(200,241,53,0.08);
+            color: var(--accent);
+            border: 1px solid rgba(200,241,53,0.25);
+            padding: 3px 10px;
+            border-radius: 20px;
+            }
+
+            table {
+            width: 100%;
+            border-collapse: collapse;
+            }
+
+            thead th {
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--muted);
+            padding: 11px 16px;
+            text-align: left;
+            background: var(--surface2);
+            border-bottom: 1px solid var(--border2);
+            }
+
+            thead th:last-child {
+            text-align: right;
+            }
+
+            tbody tr {
+            border-bottom: 1px solid var(--border);
+            transition: background 0.12s;
+            }
+
+            tbody tr:last-child {
+            border-bottom: none;
+            }
+
+            tbody tr:hover {
+            background: rgba(200,241,53,0.02);
+            }
+
+            td {
+            padding: 12px 16px;
+            vertical-align: middle;
+            font-size: 13px;
+            }
+
+            .td-title {
+            font-family: 'Syne', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            }
+
+            .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border-radius: 20px;
+            border: 1px solid;
+            white-space: nowrap;
+            }
+
+            .badge-18 {
+            color: var(--danger);
+            border-color: rgba(255,95,95,0.4);
+            background: rgba(255,95,95,0.08);
+            }
+
+            .badge-all {
+            color: var(--accent2);
+            border-color: rgba(61,255,208,0.35);
+            background: rgba(61,255,208,0.07);
+            }
+
+            .genre-chip {
+            display: inline-block;
+            font-size: 10px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: rgba(200,241,53,0.08);
+            color: var(--accent);
+            border: 1px solid rgba(200,241,53,0.2);
+            }
+
+            /* ── Stepper with editable qty input ── */
+            /* ── Stepper with editable qty input ── */
+            .stepper {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid rgba(200,241,53,0.35);
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 34px; /* Fixed height container */
+            }
+
+            .s-btn {
+            background: var(--surface2);
+            color: var(--accent);
+            border: none;
+            width: 32px;
+            height: 100%; /* Fill container height */
+            font-size: 16px;
+            font-weight: 400;
+            cursor: pointer;
+            /* FIX: Absolute centering for operational symbols */
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+            padding: 0;
+            transition: background 0.12s;
+            flex-shrink: 0;
+            }
+
+            .s-btn:hover {
+            background: rgba(200,241,53,0.1);
+            }
+
+            /* Editable number between +/- */
+            .s-qty {
+            font-family: 'Syne', sans-serif;
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--accent);
+            background: var(--surface);
+            border: none;
+            border-left: 1px solid rgba(200,241,53,0.2);
+            border-right: 1px solid rgba(200,241,53,0.2);
+            width: 46px;
+            height: 100%; /* Fill container height */
+            text-align: center;
+            outline: none;
+            -moz-appearance: textfield;
+            /* FIX: Vertical alignment alignment inside inputs */
+            padding: 0;
+            margin: 0;
+            display: inline-block;
+            vertical-align: middle;
+            }
+
+            .s-qty::-webkit-inner-spin-button,
+            .s-qty::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+            }
+
+            .s-qty:focus {
+            background: rgba(200,241,53,0.05);
+            }
+
+            .td-subtotal {
+            font-family: 'Syne', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            text-align: right;
+            white-space: nowrap;
+            /* FIX: Keeps subtotal text and remove button inline on the same baseline */
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 8px;
+            }
+
+            .btn-remove {
+            background: none;
+            border: none;
+            color: var(--muted);
+            cursor: pointer;
+            /* FIX: Remove raw padding offsets, create crisp layout footprint */
+            padding: 6px;
+            margin: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            transition: color 0.15s, background-color 0.15s;
+            }
+
+            .btn-remove:hover {
+            color: var(--danger);
+            background-color: rgba(255, 95, 95, 0.08); /* Soft background focus on hover */
+            }
+
+            /* FIX: Forces the SVG asset path vectors to scale cleanly without clipping boundaries */
+            .btn-remove svg {
+            display: block;
+            width: 12px;
+            height: 12px;
+            }
+            /* ── Purchase bar ── */
+            .purchase-bar {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            }
+
+            .total-label {
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 4px;
+            }
+
+            .total-amount {
+            font-family: 'Syne', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--text);
+            }
+
+            .total-amount sup {
+            font-family: 'DM Mono', monospace;
+            font-size: 14px;
+            color: var(--muted);
+            }
+
+            .btn-purchase {
+            font-family: 'Syne', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            /* Starting state (Disabled style when order is empty) */
+            background: var(--border2);
+            color: var(--muted);
+            border: none;
+            border-radius: var(--radius);
+            padding: 14px 32px;
+            cursor: not-allowed;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.1s;
+            }
+
+            /* Overrides the background color automatically as soon as JavaScript enables the button */
+            .btn-purchase:not(:disabled) {
+            background: #C8F135;
+            color: #0d0d0f;
+            cursor: pointer;
+            }
+
+            /* Hover effects only apply when the button is active/enabled */
+            .btn-purchase:not(:disabled):hover {
+            background: #d8ff4a;
+            box-shadow: 0 0 28px rgba(200,241,53,0.3);
+            transform: translateY(-1px);
+            }
+
+            .btn-purchase:not(:disabled):active {
+            transform: scale(0.98);
+            }
+    </style>
+</head>
+<body>
+    <div class="container mt-3">
+
+        
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <strong>Error:</strong> @TempData["Error"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <strong>Success:</strong> @TempData["Success"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+            @if (TempData["product"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <strong>Success:</strong> @TempData["product"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+    </div>
+    <div class="page-wrap">
+
+        <div class="tag">Product Management</div>
+        <h1>New <span>Purchase</span></h1>
+        <p class="subtitle">Search for a product, select it to see its stock, then add to your order.</p>
+
+        <div class="card">
+            <div class="search-row">
+                <div class="field">
+                    <label for="productSearch">Search Product</label>
+                    <input type="text"
+                           id="productSearch"
+                           autocomplete="off"
+                           placeholder="Type a product name…"
+                           oninput="onSearchInput()"
+                           onkeydown="onSearchKey(event)" />
+                    <div class="suggestions" id="suggestions"></div>
+                </div>
+                <button type="button" class="btn-add" id="btnAdd" onclick="addItem()" disabled>
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                        <path d="M6.5 1v11M1 6.5h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                    Add Item
+                </button>
+            </div>
+
+            <div class="stock-hint" id="stockHint">
+                <span class="hint-dot" id="hintDot"></span>
+                <span id="hintText"></span>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <div class="tcard-header">
+                <span class="tcard-title">Order Items</span>
+                <span class="count-badge" id="countBadge">0 items</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th class="hide-sm">Rating</th>
+                        <th class="hide-sm">Genre</th>
+                        <th>Unit Price</th>
+                        <th>Qty</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="orderBody">
+                    <tr id="emptyRow">
+                        <td colspan="6">
+                            <div class="empty-state">
+                                <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+                                    <rect x="2" y="2" width="34" height="34" rx="7" stroke="#6b6b80" stroke-width="1.5" />
+                                    <path d="M19 11v16M11 19h16" stroke="#6b6b80" stroke-width="1.5" stroke-linecap="round" />
+                                </svg>
+                                <div>No items yet — search and add products above.</div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="purchase-bar">
+            <div>
+                <div class="total-label">Order Total</div>
+                <div class="total-amount"><sup>$</sup><span id="totalAmt">0.00</span></div>
+            </div>
+
+            <form asp-controller="Sales" asp-action="CompleteSale" method="post" id="purchaseForm">
+                @Html.AntiForgeryToken()
+                <div id="hiddenInputs"></div>
+                <button type="submit" class="btn-purchase" id="btnPurchase" disabled>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M1 1h2.5l1.5 7h8.5l1.5-5H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="7" cy="14" r="1.2" fill="currentColor" />
+                        <circle cx="12.5" cy="14" r="1.2" fill="currentColor" />
+                    </svg>
+                    Add Purchase
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+    @section Scripts {
+        <script>
+                /* ═══════════════════════════════════════════════════════════════
+                   Serialize MVC model → JS array.
+                   allProducts is populated server-side; no hardcoded data.
+                   Field names match ProductDashboard exactly.
+                ═══════════════════════════════════════════════════════════════ */
+                const allProducts = @Html.Raw(
+                                System.Text.Json.JsonSerializer.Serialize(
+                                        Model.Select(p => new
+                                        {
+                                                p.ProductId,
+                                                p.Title,
+                                                p.Rating,
+                                                p.Price,
+                                                p.Genre,
+                                                p.Genreid,
+                                                p.Stock,
+                                                avilability = p.Stock > 0   // computed property
+                                        })
+                                )
+                        );
+
+                /* ── State ── */
+                let selectedProduct = null; // currently highlighted product
+                let kbIndex         = -1;   // keyboard nav index
+                const order         = [];   // [{ product, qty }]
+
+                /* ── DOM refs ── */
+                const searchEl    = document.getElementById('productSearch');
+                const suggestEl   = document.getElementById('suggestions');
+                const btnAdd      = document.getElementById('btnAdd');
+                const stockHintEl = document.getElementById('stockHint');
+                const hintDot     = document.getElementById('hintDot');
+                const hintText    = document.getElementById('hintText');
+
+                /* ═══════════════════════════════════════
+                   SEARCH & DROPDOWN
+                ═══════════════════════════════════════ */
+                function onSearchInput() {
+                    const q = searchEl.value.trim().toLowerCase();
+                    selectedProduct = null;
+                    kbIndex         = -1;
+                    btnAdd.disabled = true;
+                    hideHint();
+                    if (!q) { closeDropdown(); return; }
+
+                    const hits = allProducts.filter(p => p.Title.toLowerCase().includes(q));
+                    if (!hits.length) {
+                        suggestEl.innerHTML = `<div class="no-results">No products match "${searchEl.value}"</div>`;
+                    } else {
+                        suggestEl.innerHTML = hits.map(p => {
+                            const sc  = p.Stock === 0 ? 'stock-out' : p.Stock <= 5 ? 'stock-low' : 'stock-ok';
+                            const sl  = p.Stock === 0 ? 'Out of stock' : `${p.Stock} in stock`;
+                            const out = !p.avilability ? 'out' : '';
+                            return `
+                            <div class="sug-item ${out}" data-id="${p.ProductId}"
+                                 onclick="${p.avilability ? `pickProduct(${p.ProductId})` : ''}">
+                              <div class="sug-left">
+                                <span class="sug-title">${boldMatch(p.Title, q)}</span>
+                                <span class="sug-meta">
+                                  ${p.Genre} &nbsp;·&nbsp;
+                                  <span class="${sc}">${sl}</span>
+                                  ${p.Rating ? '&nbsp;·&nbsp;<span style="color:var(--danger)">18+</span>' : ''}
+                                </span>
+                              </div>
+                              <span class="sug-price">$${Number(p.Price).toFixed(2)}</span>
+                            </div>`;
+                        }).join('');
+                    }
+
+                    suggestEl.classList.add('open');
+                }
+
+                function boldMatch(title, q) {
+                    const i = title.toLowerCase().indexOf(q);
+                    if (i < 0) return title;
+                    return title.slice(0, i)
+                        + `<strong style="color:var(--accent)">${title.slice(i, i + q.length)}</strong>`
+                        + title.slice(i + q.length);
+                }
+
+                // INSTANT ADD UPDATE
+                function pickProduct(id) {
+                    selectedProduct = allProducts.find(p => p.ProductId === id);
+                    if (!selectedProduct) return;
+
+                    closeDropdown();
+                    addItem();
+                }
+
+                /* ── Stock hint ── */
+                function showHint(p) {
+                    const isOut = p.Stock === 0;
+                    const isLow = p.Stock > 0 && p.Stock <= 5;
+                    const color = isOut ? 'var(--danger)' : isLow ? 'var(--yellow)' : 'var(--accent2)';
+                    hintDot.style.background  = color;
+                    hintDot.style.boxShadow   = isOut ? 'none' : `0 0 5px ${color}`;
+                    hintText.style.color      = color;
+                    hintText.textContent      = isOut
+                        ? 'Out of stock — cannot be added'
+                        : `${p.Stock} unit${p.Stock !== 1 ? 's' : ''} currently available`;
+                    stockHintEl.classList.add('show');
+
+                    /* Auto-append hidden input for this product immediately on selection */
+                    syncHiddenInputs();
+                }
+
+                function hideHint() { stockHintEl.classList.remove('show'); }
+
+                /* ── Keyboard navigation ── */
+                function onSearchKey(e) {
+                    const rows = [...suggestEl.querySelectorAll('.sug-item:not(.out)')];
+                    if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        kbIndex = Math.min(kbIndex + 1, rows.length - 1);
+                        applyKbHighlight(rows);
+                    } else if (e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        kbIndex = Math.max(kbIndex - 1, 0);
+                        applyKbHighlight(rows);
+                    } else if (e.key === 'Enter') {
+                        e.preventDefault();
+                        if (kbIndex >= 0 && rows[kbIndex]) rows[kbIndex].click();
+                        else if (selectedProduct)          addItem();
+                    } else if (e.key === 'Escape') {
+                        closeDropdown();
+                    }
+                }
+
+                function applyKbHighlight(rows) {
+                    rows.forEach((r, i) => r.classList.toggle('kb-active', i === kbIndex));
+                    if (rows[kbIndex]) {
+                        const id = parseInt(rows[kbIndex].dataset.id);
+                        selectedProduct = allProducts.find(p => p.ProductId === id) || null;
+                        if (selectedProduct) showHint(selectedProduct);
+                        btnAdd.disabled = !selectedProduct;
+                    }
+                }
+
+                function closeDropdown() {
+                    suggestEl.classList.remove('open');
+                    kbIndex = -1;
+                }
+
+                document.addEventListener('click', e => {
+                    if (!e.target.closest('.field')) closeDropdown();
+                });
+
+                /* ═══════════════════════════════════════
+                   ADD ITEM
+                ═══════════════════════════════════════ */
+                function addItem() {
+                    if (!selectedProduct || !selectedProduct.avilability) return;
+
+                    const existing = order.find(o => o.product.ProductId === selectedProduct.ProductId);
+                    if (existing) {
+                        if (existing.qty < existing.product.Stock) existing.qty++;
+                    } else {
+                        order.push({ product: selectedProduct, qty: 1 });
+                    }
+
+                    renderOrder();
+                    searchEl.value  = '';
+                    selectedProduct = null;
+                    btnAdd.disabled = true;
+                    hideHint();
+                    searchEl.focus();
+                }
+
+                /* ═══════════════════════════════════════
+                   STEPPER — +/- buttons
+                ═══════════════════════════════════════ */
+                function stepQty(productId, delta) {
+                    const item = order.find(o => o.product.ProductId === productId);
+                    if (!item) return;
+                    const next = item.qty + delta;
+                    if (next <= 0)                    { removeItem(productId); return; }
+                    if (next > item.product.Stock)    return;
+                    item.qty = next;
+                    /* Update just this input + subtotal without full re-render */
+                    const row = document.querySelector(`tr[data-pid="${productId}"]`);
+                    if (row) {
+                        row.querySelector('.s-qty').value = next;
+                        row.querySelector('.td-subtotal .sub-val').textContent = (item.product.Price * next).toFixed(2);
+                    }
+                    syncHiddenInputs();
+                    recalcTotal();
+                }
+
+                /* ── Manual qty input ── */
+                function onQtyChange(productId, inputEl) {
+                    const item = order.find(o => o.product.ProductId === productId);
+                    if (!item) return;
+                    let v = parseInt(inputEl.value);
+                    if (isNaN(v) || v < 1)             v = 1;
+                    if (v > item.product.Stock)        v = item.product.Stock;
+                    item.qty       = v;
+                    inputEl.value  = v;
+                    const row = document.querySelector(`tr[data-pid="${productId}"]`);
+                    if (row) row.querySelector('.td-subtotal .sub-val').textContent = (item.product.Price * v).toFixed(2);
+                    syncHiddenInputs();
+                    recalcTotal();
+                }
+
+                function removeItem(productId) {
+                    const idx = order.findIndex(o => o.product.ProductId === productId);
+                    if (idx > -1) order.splice(idx, 1);
+                    renderOrder();
+                }
+
+                /* ═══════════════════════════════════════
+                   RENDER ORDER TABLE
+                ═══════════════════════════════════════ */
+                function renderOrder() {
+                    const tbody         = document.getElementById('orderBody');
+                    const badge         = document.getElementById('countBadge');
+                    const btnPurchase   = document.getElementById('btnPurchase');
+
+                    tbody.innerHTML = '';
+
+                    if (!order.length) {
+                        tbody.innerHTML = `
+                          <tr><td colspan="6">
+                            <div class="empty-state">
+                              <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+                                <rect x="2" y="2" width="34" height="34" rx="7" stroke="#6b6b80" stroke-width="1.5"/>
+                                <path d="M19 11v16M11 19h16" stroke="#6b6b80" stroke-width="1.5" stroke-linecap="round"/>
+                              </svg>
+                              <div>No items yet — search and add products above.</div>
+                            </div>
+                          </td></tr>`;
+                        badge.textContent    = '0 items';
+                        btnPurchase.disabled = true;
+                        document.getElementById('totalAmt').textContent = '0.00';
+                        document.getElementById('hiddenInputs').innerHTML = '';
+                        return;
+                    }
+
+                    let totalQty = 0;
+                    order.forEach(o => {
+                        const p   = o.product;
+                        const sub = (p.Price * o.qty).toFixed(2);
+                        totalQty += o.qty;
+
+                        const tr = document.createElement('tr');
+                        tr.dataset.pid = p.ProductId;
+                        tr.innerHTML = `
+                          <td class="td-title">${p.Title}</td>
+                          <td class="hide-sm">
+                            ${p.Rating
+                              ? `<span class="badge badge-18">18+</span>`
+                              : `<span class="badge badge-all">All Ages</span>`}
+                          </td>
+                          <td class="hide-sm"><span class="genre-chip">${p.Genre}</span></td>
+                          <td>$${Number(p.Price).toFixed(2)}</td>
+                          <td>
+                            <div class="stepper">
+                              <button type="button" class="s-btn" onclick="stepQty(${p.ProductId},-1)">−</button>
+                              <input  type="number" class="s-qty"
+                                      value="${o.qty}" min="1" max="${p.Stock}"
+                                      oninput="onQtyChange(${p.ProductId},this)"
+                                      onchange="onQtyChange(${p.ProductId},this)" />
+                              <button type="button" class="s-btn" onclick="stepQty(${p.ProductId},+1)">+</button>
+                            </div>
+                          </td>
+                          <td class="td-subtotal">
+                            $<span class="sub-val">${sub}</span>
+                            <button type="button" class="btn-remove" title="Remove"
+                                    onclick="removeItem(${p.ProductId})">
+                              <svg width="11" height="11" viewBox="0 0 11 11" fill="none">
+                                <path d="M1 1l9 9M10 1L1 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                              </svg>
+                            </button>
+                          </td>`;
+                        tbody.appendChild(tr);
+                    });
+
+                    badge.textContent    = `${totalQty} item${totalQty !== 1 ? 's' : ''}`;
+                    btnPurchase.disabled = false;
+                    syncHiddenInputs();
+                    recalcTotal();
+                }
+
+                /* ═══════════════════════════════════════
+                   HIDDEN INPUTS
+                   Names match ProductDashboard fields.
+                   Appended/replaced every time order changes.
+                ═══════════════════════════════════════ */
+                               function syncHiddenInputs() {
+                    document.getElementById('hiddenInputs').innerHTML =
+                        order.map((o, i) => `
+                          <input type="hidden" name="selectedItems[${i}].ProductId" value="${o.product.ProductId}" />
+                          <input type="hidden" name="selectedItems[${i}].Title"     value="${o.product.Title}" />
+                          <input type="hidden" name="selectedItems[${i}].Rating"    value="${o.product.Rating}" />
+                          <input type="hidden" name="selectedItems[${i}].Price"     value="${o.product.Price}" />
+                          <input type="hidden" name="selectedItems[${i}].Genre"     value="${o.product.Genre}" />
+                          <input type="hidden" name="selectedItems[${i}].Genreid"   value="${o.product.Genreid}" />
+                          <input type="hidden" name="selectedItems[${i}].Stock"     value="${o.product.Stock}" />
+                          <input type="hidden" name="selectedItems[${i}].Quantity"  value="${o.qty}" />`
+                        ).join('');
+                }
+
+                /* ═══════════════════════════════════════
+                   TOTAL
+                ═══════════════════════════════════════ */
+                function recalcTotal() {
+                    const t = order.reduce((s, o) => s + o.product.Price * o.qty, 0);
+                    document.getElementById('totalAmt').textContent = t.toFixed(2);
+                }
+        </script>
+    }
+</body>
+</html>

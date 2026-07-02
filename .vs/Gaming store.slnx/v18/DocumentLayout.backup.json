@@ -1,0 +1,667 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\purchaseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\purchaseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\purchaseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\purchaseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\purchasescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\purchasescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mtaha\\AppData\\Local\\Temp\\ry402tqt..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.PaymentTransactions.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\salesreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\salesreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\productdashboard\\productdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\productdashboard\\productdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\wwwroot\\css\\product-insert.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:wwwroot\\css\\product-insert.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\productdashboard\\insert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\productdashboard\\insert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\productdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\productdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\paymenttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\paymenttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\productdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\productdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\purchases\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\purchases\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\purchases\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\purchases\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\salesreport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\salesreport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\productdashboard\\insertgenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\productdashboard\\insertgenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\saleitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\wwwroot\\js\\productdashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:wwwroot\\js\\productdashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\wwwroot\\css\\productdashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:wwwroot\\css\\productdashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\migrations\\20260606090334_addsalestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:migrations\\20260606090334_addsalestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|c:\\users\\mtaha\\downloads\\gaming store\\gaming store\\migrations\\20260606131432_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C389D1A-0DF0-78FD-000F-FF447B00B8C3}|Gaming store.csproj|solutionrelative:migrations\\20260606131432_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T06:35:38.346Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PurchaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PurchaseViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\PurchaseViewModel.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PurchaseViewModel.cs",
+              "RelativeToolTip": "Models\\PurchaseViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:00:06.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.PaymentTransactions.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.PaymentTransactions.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.PaymentTransactions.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-07T11:05:27.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAvwCQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T04:25:51.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvywAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T07:06:32.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PurchaseItem.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PurchaseItem.cs",
+              "RelativeDocumentMoniker": "Models\\PurchaseItem.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PurchaseItem.cs",
+              "RelativeToolTip": "Models\\PurchaseItem.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:03:36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Login.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "Views\\Users\\Login.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:20:25.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:18:02.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "Controllers\\SalesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:15:41.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PurchasesController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\PurchasesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PurchasesController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\PurchasesController.cs",
+              "RelativeToolTip": "Controllers\\PurchasesController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAwEQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:20:03.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ry402tqt..sql",
+              "DocumentMoniker": "C:\\Users\\mtaha\\AppData\\Local\\Temp\\ry402tqt..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\ry402tqt..sql",
+              "ToolTip": "C:\\Users\\mtaha\\AppData\\Local\\Temp\\ry402tqt..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\ry402tqt..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-07T11:09:43.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:19:19.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SalesReportController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\SalesReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SalesReportController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\SalesReportController.cs",
+              "RelativeToolTip": "Controllers\\SalesReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:20:08.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAD4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:36:53.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-07T09:13:28.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductDashBoard.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\ProductDashBoard.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductDashboard\\ProductDashBoard.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\ProductDashBoard.cshtml",
+              "RelativeToolTip": "Views\\ProductDashboard\\ProductDashBoard.cshtml",
+              "ViewState": "AgIAAEECAAAAAAAAAADwv0UCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T07:29:39.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product-Insert.css",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\css\\Product-Insert.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Product-Insert.css",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\css\\Product-Insert.css",
+              "RelativeToolTip": "wwwroot\\css\\Product-Insert.css",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAkwD4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-07T09:28:20.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Insert.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\Insert.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductDashboard\\Insert.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\Insert.cshtml",
+              "RelativeToolTip": "Views\\ProductDashboard\\Insert.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T07:22:34.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\ProductDashboard.cs",
+              "RelativeDocumentMoniker": "Models\\ProductDashboard.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\ProductDashboard.cs",
+              "RelativeToolTip": "Models\\ProductDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:15:48.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:39:25.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaymentTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PaymentTransaction.cs",
+              "RelativeDocumentMoniker": "Models\\PaymentTransaction.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\PaymentTransaction.cs",
+              "RelativeToolTip": "Models\\PaymentTransaction.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:26:40.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\ProductDashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductDashboardController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\ProductDashboardController.cs",
+              "RelativeToolTip": "Controllers\\ProductDashboardController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwFsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T07:49:04.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:53:09.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:36:38.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Details.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:36:29.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:05:13.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Purchases\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Purchases\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Purchases\\Index.cshtml",
+              "RelativeToolTip": "Views\\Purchases\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:19:29.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Purchases\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Purchases\\Create.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Purchases\\Create.cshtml",
+              "RelativeToolTip": "Views\\Purchases\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:19:18.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260606131432_Final.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Migrations\\20260606131432_Final.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260606131432_Final.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Migrations\\20260606131432_Final.cs",
+              "RelativeToolTip": "Migrations\\20260606131432_Final.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:14:32.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\SalesReport\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\SalesReport\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\SalesReport\\Index.cshtml",
+              "RelativeToolTip": "Views\\SalesReport\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:10:40.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InsertGenre.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\InsertGenre.cshtml",
+              "RelativeDocumentMoniker": "Views\\ProductDashboard\\InsertGenre.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\ProductDashboard\\InsertGenre.cshtml",
+              "RelativeToolTip": "Views\\ProductDashboard\\InsertGenre.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T17:11:25.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-06T13:08:37.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T06:35:14.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20260606090334_addSalesTable.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Migrations\\20260606090334_addSalesTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260606090334_addSalesTable.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Migrations\\20260606090334_addSalesTable.cs",
+              "RelativeToolTip": "Migrations\\20260606090334_addSalesTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T09:03:34.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:38:59.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SaleItem.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\SaleItem.cs",
+              "RelativeDocumentMoniker": "Models\\SaleItem.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\SaleItem.cs",
+              "RelativeToolTip": "Models\\SaleItem.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:12:47.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\Models\\Sale.cs",
+              "RelativeToolTip": "Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:12:28.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "dbo.Products.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GameStoreManagment/True/SqlTable/dbo.Products.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-02T19:30:44.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductDashBoard.js",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\js\\ProductDashBoard.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\ProductDashBoard.js",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\js\\ProductDashBoard.js",
+              "RelativeToolTip": "wwwroot\\js\\ProductDashBoard.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-31T09:08:07.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProductDashBoard.css",
+              "DocumentMoniker": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\css\\ProductDashBoard.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\ProductDashBoard.css",
+              "ToolTip": "C:\\Users\\mtaha\\Downloads\\Gaming store\\Gaming store\\wwwroot\\css\\ProductDashBoard.css",
+              "RelativeToolTip": "wwwroot\\css\\ProductDashBoard.css",
+              "ViewState": "AgIAAB0CAAAAAAAAAAAcwDcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-31T09:08:04.001Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

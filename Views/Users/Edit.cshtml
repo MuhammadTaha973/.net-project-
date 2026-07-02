@@ -1,0 +1,89 @@
+@model Gaming_store.Models.User
+
+@{
+    ViewData["Title"] = "Edit User";
+}
+
+<div class="container my-4" style="max-width: 800px;">
+    <h1 class="display-6 fw-bold">Modify User Settings</h1>
+    <hr />
+
+    <div class="card shadow-sm border-0 p-4 bg-light">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            <input type="hidden" asp-for="Id" />
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label asp-for="FirstName" class="form-label fw-semibold">First Name</label>
+                    <input asp-for="FirstName" class="form-control" />
+                    <span asp-validation-for="FirstName" class="text-danger small"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="LastName" class="form-label fw-semibold">Last Name</label>
+                    <input asp-for="LastName" class="form-control" />
+                    <span asp-validation-for="LastName" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label asp-for="Password" class="form-label fw-semibold"></label>
+                    <input asp-for="Password" class="form-control" type="password" />
+                    <span asp-validation-for="Password" class="text-danger small"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="ConfirmPassword" class="form-label fw-semibold">Confirm Password</label>
+                    <input asp-for="ConfirmPassword" class="form-control" type="password" />
+                    <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label asp-for="EmailId" class="form-label fw-semibold">Email Address</label>
+                    <input asp-for="EmailId" class="form-control" />
+                    <span asp-validation-for="EmailId" class="text-danger small"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Cnic" class="form-label fw-semibold">CNIC</label>
+                    <input asp-for="Cnic" class="form-control" />
+                    <span asp-validation-for="Cnic" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <label asp-for="AccessRole" class="form-label fw-semibold">Access Role</label>
+                    <input asp-for="AccessRole" class="form-control" type="number" />
+                    <span asp-validation-for="AccessRole" class="text-danger small"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="DateOfJoining" class="form-label fw-semibold">Date of Joining</label>
+                    <input asp-for="DateOfJoining" class="form-control" type="date" />
+                    <span asp-validation-for="DateOfJoining" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="form-check form-switch mb-4">
+                <input class="form-check-input" type="checkbox" asp-for="Status" id="statusSwitch">
+                <label class="form-check-label fw-semibold" for="statusSwitch">Profile Active Status</label>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="Address" class="form-label fw-semibold"></label>
+                <textarea asp-for="Address" class="form-control" rows="2"></textarea>
+                <span asp-validation-for="Address" class="text-danger small"></span>
+            </div>
+
+            <div class="d-flex gap-2 justify-content-end">
+                <a asp-action="Index" class="btn btn-outline-secondary px-4">Cancel</a>
+                <button type="submit" class="btn btn-warning px-4 fw-semibold">Save Updates</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

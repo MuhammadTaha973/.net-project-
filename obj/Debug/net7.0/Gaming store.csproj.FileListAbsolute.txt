@@ -1,0 +1,236 @@
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\appsettings.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.runtime.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.endpoints.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.exe
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.deps.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.runtimeconfig.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Gaming store.pdb
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Humanizer.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.csproj.AssemblyReference.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfoInputs.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfo.cs
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.csproj.CoreCompileInputs.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cs
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\scopedcss\bundle\Gaming store.styles.css
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\scopedcss\projectbundle\Gaming store.bundle.scp.css
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming s.E0C29055.Up2Date
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\refint\Gaming store.dll
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.pdb
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\Gaming store.genruntimeconfig.cache
+C:\Users\mtaha\Desktop\uni\sem 4\AP lab\MvcPractice\Gaming store\obj\Debug\net7.0\ref\Gaming store.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Humanizer.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\bundle\Gaming store.styles.css
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\projectbundle\Gaming store.bundle.scp.css
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\refint\Gaming store.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.pdb
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\appsettings.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.runtime.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.endpoints.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.exe
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.deps.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.dll
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.pdb
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming s.E0C29055.Up2Date
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\Gaming store\Gaming store\obj\Debug\net7.0\ref\Gaming store.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\appsettings.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.runtime.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.staticwebassets.endpoints.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.exe
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.deps.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.runtimeconfig.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Gaming store.pdb
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Humanizer.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\bin\Debug\net7.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.csproj.AssemblyReference.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfoInputs.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.AssemblyInfo.cs
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.csproj.CoreCompileInputs.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.RazorAssemblyInfo.cs
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\bundle\Gaming store.styles.css
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\scopedcss\projectbundle\Gaming store.bundle.scp.css
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming s.E0C29055.Up2Date
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\refint\Gaming store.dll
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.pdb
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\Gaming store.genruntimeconfig.cache
+C:\Users\mtaha\Downloads\Gaming store\Gaming store\obj\Debug\net7.0\ref\Gaming store.dll

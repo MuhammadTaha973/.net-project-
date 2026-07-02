@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Purchase>
+
+@{
+    ViewData["Title"] = "Purchase History Dashboard";
+}
+
+<div class="container my-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="display-6 fw-bold m-0">Inventory Purchases</h1>
+            <p class="text-muted m-0">Review inbound procurement orders and supply costs</p>
+        </div>
+        <a asp-action="Create" class="btn btn-primary px-4 fw-semibold shadow-sm">+ Log New Bulk Purchase</a>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th class="ps-3">Order ID</th>
+                        <th>Processed By</th>
+                        <th>Order Timestamp</th>
+                        <th>Grand Total Cost</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (!Model.Any())
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center py-4 text-muted">No purchase logs discovered in the system ledger.</td>
+                        </tr>
+                    }
+                    else
+                    {
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="ps-3 fw-bold">#@item.Id</td>
+                                <td>@(item.User != null ? $"{item.User.FirstName} {item.User.LastName}" : $"User ID: {item.UserId}")</td>
+                                <td>@item.OrderedAt.ToString("yyyy-MM-dd HH:mm")</td>
+                                <td class="fw-bold text-success">$@item.Total.ToString("F2")</td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

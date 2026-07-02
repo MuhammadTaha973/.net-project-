@@ -1,0 +1,99 @@
+﻿@model ProductDashboard
+@section Styles {
+    <link rel="stylesheet" href="~/css/Product-Insert.css" asp-append-version="true" />
+}
+<div>
+    
+</div>
+<div class="page-wrap">
+    <div class="header">
+        <div class="tag">Product Management</div>
+        <h1>Add New <span>Product</span></h1>
+        <p class="subtitle">Fill in all fields and click Insert to save the product.</p>
+    </div>
+
+    <div class="card">
+<form method="post" id="productForm"  asp-action="Insert">
+    <div class="grid-2">
+
+        <!-- Title -->
+        <div class="field full">
+            <label asp-for="Title" >Title <span class="req">*</span></label>
+            <input asp-for="Title" type="text" id="title"  placeholder="e.g. The Last of Us Part II" />
+        </div>
+
+        
+        <!-- Price -->
+        <div class="field">
+            <label asp-for="Price">Price (USD) <span class="req">*</span></label>
+            <input asp-for="Price" type="number" id="price"  min="0" step="0.01" placeholder="0.00" />
+           
+        </div>
+
+        <!-- Stock -->
+        <div class="field">
+            <label asp-for="Stock">Stock <span class="req">*</span></label>
+            <input asp-for="Stock" type="number" id="stock"  min="0" placeholder="0" oninput="updateAvail()" />
+        </div>
+
+        <!-- GenreId (hidden / manual) -->
+        <!-- Genre -->
+        <div class="field">
+            <label asp-for ="Genreid">
+                Genre <span class="req">*</span></label>
+             <select asp-for="Genreid" id="genre" >
+             @foreach(var row in Model.Genres)
+                {
+                    <option width="14" value="@row.Id">@row.Title</option>
+                }
+                </select>
+        </div>
+        <!-- Rating -->
+        <div class="field full">
+            <label asp-for="Rating">Rating (Mature Content)</label>
+            <div class="toggle-row">
+                <span class="toggle-label-text">Mark as rated / mature</span>
+                <label class="toggle">
+                    <input asp-for="Rating" type="checkbox" id="rating"  />
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Availability (computed) -->
+        <div class="field full">
+            <label>Availability <small style="text-transform:none;font-size:10px;color:var(--muted)">(auto — based on stock)</small></label>
+            <div class="toggle-row">
+                <span class="toggle-label-text">Product is available</span>
+                <span id="availBadge" class="avail-badge avail-no">Out of Stock</span>
+            </div>
+        </div>
+
+    </div>
+
+    <hr class="divider" />
+
+    <div class="info-row">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <circle cx="7" cy="7" r="6" stroke="#6b6b80" stroke-width="1.2" />
+            <path d="M7 6v4M7 4.5v.5" stroke="#6b6b80" stroke-width="1.2" stroke-linecap="round" />
+        </svg>
+        Fields marked <span style="color:var(--accent)">*</span> are required. Availability is calculated automatically.
+    </div>
+
+    <button asp-action="Insert"  type="submit" class="btn-insert">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 3v10M3 8h10" stroke="#0d0d0f" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        Insert Product
+    </button>
+           <button asp-action="InsertG"  class="btn-insert">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3v10M3 8h10" stroke="#0d0d0f" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                Insert new Genre
+            </button>
+</form>
+
+    </div>
+</div>

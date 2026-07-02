@@ -1,0 +1,50 @@
+@model Gaming_store.Models.User
+
+@{
+    ViewData["Title"] = "User Summary";
+}
+
+<div class="container my-4" style="max-width: 700px;">
+    <h1 class="display-6 fw-bold">User Information Profile</h1>
+    <hr />
+    <div class="card shadow-sm border-0 p-4">
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-bold text-muted mb-3">First Name</dt>
+            <dd class="col-sm-8 mb-3">@Model.FirstName</dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">Last Name</dt>
+            <dd class="col-sm-8 mb-3">@Model.LastName</dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">Email ID</dt>
+            <dd class="col-sm-8 mb-3">@Model.EmailId</dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">CNIC Code</dt>
+            <dd class="col-sm-8 mb-3"><code>@Model.Cnic</code></dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">System Access Role</dt>
+            <dd class="col-sm-8 mb-3"><span class="badge bg-secondary">ID: @Model.AccessRole</span></dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">Account Status</dt>
+            <dd class="col-sm-8 mb-3">
+              @if (Model.Status)
+{
+    <span class="badge rounded-pill bg-success">Active Profile</span>
+}
+else
+{
+    <span class="badge rounded-pill bg-danger">Suspended / Inactive</span>
+}
+            </dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">Date of Joining</dt>
+            <dd class="col-sm-8 mb-3">@Model.DateOfJoining.ToString("MMMM dd, yyyy")</dd>
+
+            <dt class="col-sm-4 fw-bold text-muted mb-3">Physical Address</dt>
+            <dd class="col-sm-8 mb-0">@Model.Address</dd>
+        </dl>
+    </div>
+    <div class="mt-4 d-flex gap-2">
+        <a asp-action="Index" class="btn btn-secondary px-4">Back to Registry</a>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning px-4 fw-semibold">Edit Profile</a>
+    </div>
+</div>
